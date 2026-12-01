@@ -3,5 +3,5 @@
 </p>
 
 <p align="center">
-  <b>cansado como sempre</b>
+  <b>automating things so I can sleep more</b>
 </p>
